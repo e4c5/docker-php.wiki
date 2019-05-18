@@ -1,0 +1,3 @@
+There are far too many PHP developers out there using the XAMP, WAMP, MAMP etc guided by outdated articles that advocate their use along with phpmyadmin. The reality is that the modern way to set up a PHP and mysql is far easier than to relying these blackbox stacks.
+
+The objective of this project is to make available a docker-compose file that quickly and easily sets up php with nginx and mysql so that developers can just jump in and start coding without having to worry about installation or deployment.
